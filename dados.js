@@ -7,8 +7,8 @@
    ========================================================= */
 
 const SITE = {
-  titulo: "Nas Unidades",
-  subtitulo: "TIC · 2026/2027",
+  titulo: "TIC nas Unidades",
+  subtitulo: "2026/2027",
   saudacao: "Olá! O que vamos fazer hoje?",
   rodape: {
     linha1: "Projeto TIC nas Unidades · 2026/2027",
