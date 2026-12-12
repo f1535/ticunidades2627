@@ -75,8 +75,9 @@ const PAGINAS = [
     cor: "turquesa",
     icone: "livro",
     plataformas: [
-      { nome: "Unidade 1", descricao: "Portefólio digital dos alunos da Unidade 1.", link: "https://www.bulbapp.com/" },
-      { nome: "Unidade 2", descricao: "Portefólio digital dos alunos da Unidade 2.", link: "https://www.bulbapp.com/" }
+      { nome: "Unidade X", descricao: "Portefólio digital dos alunos da Unidade opção bulbapp.", link: "https://www.bulbapp.com/" },
+      { nome: "Unidade X", descricao: "Portefólio digital dos alunos da Unidade opção wakelet.", link: "https://wakelet.com/" },
+      { nome: "Unidade X", descricao: "Portefólio digital dos alunos da Unidade opção padlet.", link: "https://padlet.com/" }
     ]
   }
 ];
