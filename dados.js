@@ -7,12 +7,12 @@
    ========================================================= */
 
 const SITE = {
-  titulo: "TIC nas Unidades",
+  titulo: "TIC Inclusiva",
   subtitulo: "2026/2027",
   saudacao: "Olá! O que vamos fazer hoje?",
   rodape: {
-    linha1: "Projeto TIC nas Unidades · 2026/2027",
-    linha2: "Em colaboração com as Unidades",
+    linha1: "Projeto TIC Inclusiva · 2026/2027",
+    linha2: "Em colaboração com a Educação Especial",
     escola: "Agrupamento de Escolas de Nun'Álvares",
     escolaLink: "https://www.aenunalvares.edu.pt/",
     email: "f1535@aenunalvares.edu.pt"
